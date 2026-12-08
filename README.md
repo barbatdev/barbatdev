@@ -1,85 +1,76 @@
-# Juan Barbat
-
 <p align="center">
-  <img src="assets/profile-hero.svg" alt="Juan Barbat: IA aplicada, arquitectura y modernización de software" width="960">
+  <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/uruguay.md#barbatdev"><img src="assets/hero.svg" alt="Juan Barbat: ranking de contribuciones públicas en Uruguay, actualizado cada día. Maintainer de Gentle-AI, embajador de NaN.Builders y RefactorIA." width="960"></a>
 </p>
 
 <p align="center">
-  <strong>IA que funciona en producción. Arquitectura que sobrevive a la IA.</strong>
+  <a href="https://barbat.dev"><code>barbat.dev</code></a> ·
+  <a href="https://x.com/juan_barbat"><code>x/@juan_barbat</code></a> ·
+  <a href="https://www.youtube.com/@RefactorIA"><code>youtube/labs</code></a> ·
+  <a href="https://www.youtube.com/@RefactorIADevs"><code>youtube/devs</code></a> ·
+  <a href="https://discord.gg/PT5EHv6nMM"><code>discord/refactoria</code></a>
 </p>
 
-<p align="center">
-  <a href="https://barbat.dev"><img src="https://img.shields.io/badge/barbat.dev-000000?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="barbat.dev"></a>
-  <a href="https://x.com/juan_barbat"><img src="https://img.shields.io/badge/%40juan__barbat-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://www.youtube.com/@RefactorIA"><img src="https://img.shields.io/badge/YouTube%20Labs-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="RefactorIA Labs"></a>
-  <a href="https://www.youtube.com/@RefactorIADevs"><img src="https://img.shields.io/badge/YouTube%20Devs-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="RefactorIA Devs"></a>
-  <a href="https://discord.gg/PT5EHv6nMM"><img src="https://img.shields.io/badge/Discord%20RefactorIA-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/uruguay.md#barbatdev"><img src="https://raw.githubusercontent.com/gayanvoice/top-github-users-ranking/main/svg/uruguay/barbatdev.svg" alt="Ranking de contribuciones públicas en Uruguay" height="28"></a>
-</p>
+## Quién soy.
 
-<p align="center">
-  <a href="https://github.com/barbatdev"><img src="https://github-readme-streak-stats.herokuapp.com/?user=barbatdev" alt="Racha de contribuciones en GitHub" width="420"></a>
-</p>
-
----
-
-## Quién soy
-
-Integro capacidades de IA en sistemas que ya tienen usuarios, deuda técnica, restricciones de seguridad y necesidad de mantenimiento. El objetivo no es sumar IA por tendencia: es resolver un problema concreto sin deteriorar la arquitectura.
+Integro IA en sistemas que ya tienen usuarios, deuda técnica, restricciones de seguridad y necesidad de mantenimiento. El objetivo no es sumar IA por tendencia: es resolver un problema concreto sin deteriorar la arquitectura.
 
 **Maintainer** del ecosistema [Gentle-AI™](https://github.com/Gentleman-Programming/gentle-ai) · **Embajador** de [NaN.Builders](https://nan.builders/)
 
----
+## Lo que mantengo.
 
-## Ecosistema Gentle-AI™
+Trabajo público, verificable commit a commit. Los números se actualizan cada día.
 
-Proyectos que mantengo y desarrollo:
-
-| Proyecto | Qué es |
-| --- | --- |
-| [![Gentle-AI™](https://img.shields.io/badge/Gentle--AI™-1a1a2e?style=flat-square&logo=github)](https://github.com/Gentleman-Programming/gentle-ai) | La distribución completa de disciplina de ingeniería para agentes de código. |
-| [![Gentle-Shell™](https://img.shields.io/badge/Gentle--Shell™-1a1a2e?style=flat-square&logo=github)](https://github.com/Gentleman-Programming/gentle-shell) | Shell para trabajo controlado con agentes. |
-| [![Engram](https://img.shields.io/badge/Engram™-1a1a2e?style=flat-square&logo=github)](https://github.com/Gentleman-Programming/engram) | Memoria persistente para agentes de código. |
+<p>
+  <a href="https://github.com/Gentleman-Programming/gentle-ai"><img src="assets/projects/gentle-ai.svg" alt="Gentle-AI: posición como contribuidor, PRs mergeados y estrellas" width="32%"></a>
+  <a href="https://github.com/Gentleman-Programming/gentle-shell"><img src="assets/projects/gentle-shell.svg" alt="Gentle-Shell: posición como contribuidor, PRs mergeados y estrellas" width="32%"></a>
+  <a href="https://github.com/Gentleman-Programming/engram"><img src="assets/projects/engram.svg" alt="Engram: posición como contribuidor, PRs mergeados y estrellas" width="32%"></a>
+</p>
 
 Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompaño la adopción de su plataforma de modelos para agentes en la comunidad hispanohablante.
 
----
+### Últimos PRs mergeados.
 
-## RefactorIA
+<!-- prs:start -->
+- [feat(intercom): a passive inbox that never wakes a session (#3664, slice 1/6)](https://github.com/Gentleman-Programming/gentle-shell/pull/3762) <sub><code>Gentleman-Programming/gentle-shell</code> · 8 dic 2026</sub>
+- [docs(verification): record the published beta1 release evidence](https://github.com/refactor-ia/cortex/pull/488) <sub><code>refactor-ia/cortex</code> · 4 dic 2026</sub>
+- [docs(verification): record beta1 capability invocation and QA journey evidence](https://github.com/refactor-ia/cortex/pull/486) <sub><code>refactor-ia/cortex</code> · 4 dic 2026</sub>
+- [docs(verification): record beta1 lifecycle evidence for candidate rc.2](https://github.com/refactor-ia/cortex/pull/484) <sub><code>refactor-ia/cortex</code> · 3 dic 2026</sub>
+- [fix(cli): print the update backup only when one was captured](https://github.com/refactor-ia/cortex/pull/481) <sub><code>refactor-ia/cortex</code> · 3 dic 2026</sub>
+<!-- prs:end -->
+
+## RefactorIA.
 
 Comunidad en español para developers que migran hacia stacks modernos e integran IA con criterio técnico. Código real, sin demos de marketing.
 
-| Plataforma | Link |
-| --- | --- |
-| 🌐 Sitio | [refactoria.dev](https://refactoria.dev) |
-| 📺 [RefactorIA Labs](https://www.youtube.com/@RefactorIA) | Laboratorios, experimentos e integraciones con evidencia práctica. |
-| 📺 [RefactorIA Devs](https://www.youtube.com/@RefactorIADevs) | Práctica profesional, arquitectura y modernización. |
-| 💬 [Discord](https://discord.gg/PT5EHv6nMM) | La comunidad, día a día. |
-| 🐙 [GitHub](https://github.com/refactor-ia) | Repositorios y trabajo rastreable. |
+<!-- videos:start -->
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=O95RAtUCnGw"><img src="https://i.ytimg.com/vi/O95RAtUCnGw/hqdefault.jpg" alt="Escalando la app de presupuestos: de SaaS chico a SaaS grandecito" width="100%"></a><br><sub><code>refactoria labs</code> · 26 oct 2026</sub><br><a href="https://www.youtube.com/watch?v=O95RAtUCnGw">Escalando la app de presupuestos: de SaaS chico a SaaS grandecito</a></td>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=Sgw2ZHGrkk4"><img src="https://i.ytimg.com/vi/Sgw2ZHGrkk4/hqdefault.jpg" alt="Devlog #011" width="100%"></a><br><sub><code>refactoria labs</code> · 17 oct 2026</sub><br><a href="https://www.youtube.com/watch?v=Sgw2ZHGrkk4">Devlog #011</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=t-bQJKPutig"><img src="https://i.ytimg.com/vi/t-bQJKPutig/hqdefault.jpg" alt="Sueldos, recruiters y carrera en IT: lo que no te dicen" width="100%"></a><br><sub><code>refactoria devs</code> · 7 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=t-bQJKPutig">Sueldos, recruiters y carrera en IT: lo que no te dicen</a></td>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=jZgh4Go3iTk"><img src="https://i.ytimg.com/vi/jZgh4Go3iTk/hqdefault.jpg" alt="DevLog - RefactorIA" width="100%"></a><br><sub><code>refactoria devs</code> · 5 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=jZgh4Go3iTk">DevLog - RefactorIA</a></td>
+</tr>
+</table>
+<!-- videos:end -->
 
----
+[`refactoria.dev`](https://refactoria.dev) · [`youtube/labs`](https://www.youtube.com/@RefactorIA) laboratorios e integraciones con evidencia · [`youtube/devs`](https://www.youtube.com/@RefactorIADevs) práctica profesional y arquitectura · [`discord`](https://discord.gg/PT5EHv6nMM) la comunidad, día a día · [`github/refactor-ia`](https://github.com/refactor-ia) repositorios
 
-## Colaboración
+## Trabajemos.
 
 Ofrezco [mentoría individual sobre IA](https://barbat.dev/mentoria) y consultoría para evaluar, diseñar o implementar soluciones sin comprometer arquitectura, seguridad ni mantenibilidad.
 
-<details>
-<summary><strong>Trabajo profesional y confidencialidad</strong></summary>
+¿Una necesidad concreta de IA, arquitectura o modernización? Escribime a [`juan@barbat.dev`](mailto:juan@barbat.dev).
 
-> Mi trabajo principal para empresas se realiza a través de InnIT-SAS. Muchos de esos sistemas y repositorios son privados por razones normales de confidencialidad profesional: pertenecen a clientes, contienen contexto operativo sensible o no fueron concebidos como proyectos públicos.
+<details>
+<summary><strong>Lo público y lo privado</strong></summary>
+
+> Mi trabajo para empresas se hace a través de InnIT-SAS, en repositorios privados de clientes. Por eso cerca del 80% de mi actividad en GitHub no es visible.
 >
-> Por eso este perfil no pretende representar volumen de contribuciones open source. Los repositorios públicos disponibles son una muestra acotada; el criterio de trabajo está en construir, mantener y mejorar software que funcione bajo condiciones reales.
+> El ranking de arriba cuenta solo contribuciones públicas: lo que cualquiera puede abrir y revisar.
 
 </details>
-
----
-
-## Contacto
-
-<p align="center">
-  ¿Una necesidad concreta de IA, arquitectura o modernización?<br>
-  <a href="mailto:juan@barbat.dev"><img src="https://img.shields.io/badge/juan%40barbat.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
 
 ---
 
