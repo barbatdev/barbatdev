@@ -14,6 +14,11 @@
   <a href="https://www.youtube.com/@RefactorIA"><img src="https://img.shields.io/badge/YouTube%20Labs-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="RefactorIA Labs"></a>
   <a href="https://www.youtube.com/@RefactorIADevs"><img src="https://img.shields.io/badge/YouTube%20Devs-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="RefactorIA Devs"></a>
   <a href="https://discord.gg/PT5EHv6nMM"><img src="https://img.shields.io/badge/Discord%20RefactorIA-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/uruguay.md#barbatdev"><img src="https://raw.githubusercontent.com/gayanvoice/top-github-users-ranking/main/svg/uruguay/barbatdev.svg" alt="Ranking de contribuciones públicas en Uruguay" height="28"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/barbatdev"><img src="https://github-readme-streak-stats.herokuapp.com/?user=barbatdev" alt="Racha de contribuciones en GitHub" width="420"></a>
 </p>
 
 ---
