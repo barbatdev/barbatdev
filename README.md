@@ -21,9 +21,9 @@ Integro IA en sistemas que ya tienen usuarios, deuda técnica, restricciones de 
 Trabajo público, verificable commit a commit. Los números se actualizan cada día.
 
 <p>
-  <a href="https://github.com/Gentleman-Programming/gentle-ai"><img src="assets/projects/gentle-ai.svg" alt="Gentle-AI: posición como contribuidor, PRs mergeados y estrellas" width="32%"></a>
-  <a href="https://github.com/Gentleman-Programming/gentle-shell"><img src="assets/projects/gentle-shell.svg" alt="Gentle-Shell: posición como contribuidor, PRs mergeados y estrellas" width="32%"></a>
-  <a href="https://github.com/Gentleman-Programming/engram"><img src="assets/projects/engram.svg" alt="Engram: posición como contribuidor, PRs mergeados y estrellas" width="32%"></a>
+  <a href="https://github.com/Gentleman-Programming/gentle-ai"><img src="assets/projects/gentle-ai.svg" alt="Gentle-AI: posición como contribuidor, commits y estrellas" width="32%"></a>
+  <a href="https://github.com/Gentleman-Programming/gentle-shell"><img src="assets/projects/gentle-shell.svg" alt="Gentle-Shell: posición como contribuidor, commits y estrellas" width="32%"></a>
+  <a href="https://github.com/Gentleman-Programming/engram"><img src="assets/projects/engram.svg" alt="Engram: posición como contribuidor, commits y estrellas" width="32%"></a>
 </p>
 
 Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompaño la adopción de su plataforma de modelos para agentes en la comunidad hispanohablante.

@@ -164,13 +164,13 @@ async function rest(path) {
 }
 
 async function project(p) {
-  const [repo, contributors, merged] = await Promise.all([
+  const [repo, contributors] = await Promise.all([
     rest(`repos/${p.repo}`),
     rest(`repos/${p.repo}/contributors?per_page=100`),
-    rest(`search/issues?q=${encodeURIComponent(`repo:${p.repo} author:${USER} is:pr is:merged`)}&per_page=1`),
   ]);
+  // GitHub ranks contributors by commits on the default branch: the card shows that same metric.
   const pos = contributors.findIndex((c) => c.login === USER) + 1;
-  return { ...p, stars: repo.stargazers_count, pos, merged: merged.total_count };
+  return { ...p, stars: repo.stargazers_count, pos, commits: pos ? contributors[pos - 1].contributions : 0 };
 }
 
 function renderCard(c) {
@@ -180,11 +180,11 @@ function renderCard(c) {
   for (const w of words) { const l = lines.length - 1; if ((lines[l] + " " + w).trim().length > 30 && lines[l]) lines.push(w); else lines[l] = (lines[l] + " " + w).trim(); }
   const stats = [
     c.pos ? [`#${c.pos}`, "contribuidor"] : null,
-    [fmt(c.merged), "PRs"],
+    [fmt(c.commits), "commits"],
     [fmt(c.stars), "estrellas"],
   ].filter(Boolean);
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" role="img" aria-labelledby="t">
-<title id="t">${esc(c.name)}: ${stats.map(([v, l]) => `${v} ${l}`).join(", ")} (PRs mergeados)</title>
+<title id="t">${esc(c.name)}: ${stats.map(([v, l]) => `${v} ${l}`).join(", ")}</title>
 <style>
 @font-face{font-family:"Inter";font-weight:400;src:url(data:font/woff2;base64,${font("inter-regular.woff2")}) format("woff2")}
 @font-face{font-family:"Inter";font-weight:500;src:url(data:font/woff2;base64,${font("inter-medium.woff2")}) format("woff2")}
@@ -257,5 +257,5 @@ writeFileSync(OUT, render(r, a));
 for (const c of cards) writeFileSync(new URL(`../assets/projects/${c.repo.split("/")[1]}.svg`, import.meta.url), renderCard(c));
 writeFileSync(README, readme);
 console.log(`hero: #${r.pos}/${r.total}, ${a.total} contribs, ${a.prs} PRs/${a.repos} repos, streak ${a.current} (max ${a.longest})`);
-console.log(`projects: ${cards.map((c) => `${c.name} #${c.pos} ${c.merged} PRs ${c.stars}★`).join(" | ")}`);
+console.log(`projects: ${cards.map((c) => `${c.name} #${c.pos} ${c.commits} commits ${c.stars}★`).join(" | ")}`);
 console.log(`videos: ${vids.length} · prs: ${prs.split("\n").length}`);
