@@ -30,11 +30,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
-- [feat(intercom): a passive inbox that never wakes a session (#3664, slice 1/6)](https://github.com/Gentleman-Programming/gentle-shell/pull/3762) <sub><code>Gentleman-Programming/gentle-shell</code> · 8 dic 2026</sub>
-- [docs(verification): record the published beta1 release evidence](https://github.com/refactor-ia/cortex/pull/488) <sub><code>refactor-ia/cortex</code> · 4 dic 2026</sub>
-- [docs(verification): record beta1 capability invocation and QA journey evidence](https://github.com/refactor-ia/cortex/pull/486) <sub><code>refactor-ia/cortex</code> · 4 dic 2026</sub>
-- [docs(verification): record beta1 lifecycle evidence for candidate rc.2](https://github.com/refactor-ia/cortex/pull/484) <sub><code>refactor-ia/cortex</code> · 3 dic 2026</sub>
-- [fix(cli): print the update backup only when one was captured](https://github.com/refactor-ia/cortex/pull/481) <sub><code>refactor-ia/cortex</code> · 3 dic 2026</sub>
+- [docs(verification): record the published beta2 and beta3 release evidence](https://github.com/refactor-ia/cortex/pull/503) <sub><code>refactor-ia/cortex</code> · 9 dic 2026</sub>
+- [CI de macOS: tests de Rust y Baseline en macos-14 (#241)](https://github.com/egdev6/antena/pull/408) <sub><code>egdev6/antena</code> · 9 dic 2026</sub>
+- [feat(constitution): lifecycle reporting, uninstall protection and amendment docs](https://github.com/refactor-ia/cortex/pull/501) <sub><code>refactor-ia/cortex</code> · 9 dic 2026</sub>
+- [feat(constitution): project constitution guidance to every runtime](https://github.com/refactor-ia/cortex/pull/500) <sub><code>refactor-ia/cortex</code> · 9 dic 2026</sub>
+- [feat(constitution): read project constitution v1 with read/not\_available/conflict](https://github.com/refactor-ia/cortex/pull/499) <sub><code>refactor-ia/cortex</code> · 9 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.
@@ -44,12 +44,12 @@ Comunidad en español para developers que migran hacia stacks modernos e integra
 <!-- videos:start -->
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=AnK9X-dOg-w"><img src="https://i.ytimg.com/vi/AnK9X-dOg-w/hqdefault.jpg" alt="El live más accidentado: OBS, YouTube y dos cortes de luz" width="100%"></a><br><sub><code>refactoria devs</code> · 9 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=AnK9X-dOg-w">El live más accidentado: OBS, YouTube y dos cortes de luz</a></td>
 <td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=t-bQJKPutig"><img src="https://i.ytimg.com/vi/t-bQJKPutig/hqdefault.jpg" alt="Sueldos, recruiters y carrera en IT: lo que no te dicen" width="100%"></a><br><sub><code>refactoria devs</code> · 7 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=t-bQJKPutig">Sueldos, recruiters y carrera en IT: lo que no te dicen</a></td>
-<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=jZgh4Go3iTk"><img src="https://i.ytimg.com/vi/jZgh4Go3iTk/hqdefault.jpg" alt="DevLog - RefactorIA" width="100%"></a><br><sub><code>refactoria devs</code> · 5 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=jZgh4Go3iTk">DevLog - RefactorIA</a></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=jZgh4Go3iTk"><img src="https://i.ytimg.com/vi/jZgh4Go3iTk/hqdefault.jpg" alt="DevLog - RefactorIA" width="100%"></a><br><sub><code>refactoria devs</code> · 5 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=jZgh4Go3iTk">DevLog - RefactorIA</a></td>
 <td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=l6096cIQ_8Q"><img src="https://i.ytimg.com/vi/l6096cIQ_8Q/hqdefault.jpg" alt="DevLog - RefactorIA" width="100%"></a><br><sub><code>refactoria devs</code> · 5 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=l6096cIQ_8Q">DevLog - RefactorIA</a></td>
-<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=8cne1bF3Aqk"><img src="https://i.ytimg.com/vi/8cne1bF3Aqk/hqdefault.jpg" alt="Product engineering y soft skills: lo que va a valer con IA" width="100%"></a><br><sub><code>refactoria devs</code> · 4 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=8cne1bF3Aqk">Product engineering y soft skills: lo que va a valer con IA</a></td>
 </tr>
 </table>
 <!-- videos:end -->
