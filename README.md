@@ -5,8 +5,7 @@
 <p align="center">
   <a href="https://barbat.dev"><code>barbat.dev</code></a> ·
   <a href="https://x.com/juan_barbat"><code>x/@juan_barbat</code></a> ·
-  <a href="https://www.youtube.com/@RefactorIA"><code>youtube/labs</code></a> ·
-  <a href="https://www.youtube.com/@RefactorIADevs"><code>youtube/devs</code></a> ·
+  <a href="https://www.youtube.com/@RefactorIADevs"><code>youtube</code></a> ·
   <a href="https://discord.gg/PT5EHv6nMM"><code>discord/refactoria</code></a>
 </p>
 
@@ -45,17 +44,17 @@ Comunidad en español para developers que migran hacia stacks modernos e integra
 <!-- videos:start -->
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=O95RAtUCnGw"><img src="https://i.ytimg.com/vi/O95RAtUCnGw/hqdefault.jpg" alt="Escalando la app de presupuestos: de SaaS chico a SaaS grandecito" width="100%"></a><br><sub><code>refactoria labs</code> · 26 oct 2026</sub><br><a href="https://www.youtube.com/watch?v=O95RAtUCnGw">Escalando la app de presupuestos: de SaaS chico a SaaS grandecito</a></td>
-<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=Sgw2ZHGrkk4"><img src="https://i.ytimg.com/vi/Sgw2ZHGrkk4/hqdefault.jpg" alt="Devlog #011" width="100%"></a><br><sub><code>refactoria labs</code> · 17 oct 2026</sub><br><a href="https://www.youtube.com/watch?v=Sgw2ZHGrkk4">Devlog #011</a></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=t-bQJKPutig"><img src="https://i.ytimg.com/vi/t-bQJKPutig/hqdefault.jpg" alt="Sueldos, recruiters y carrera en IT: lo que no te dicen" width="100%"></a><br><sub><code>refactoria devs</code> · 7 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=t-bQJKPutig">Sueldos, recruiters y carrera en IT: lo que no te dicen</a></td>
 <td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=jZgh4Go3iTk"><img src="https://i.ytimg.com/vi/jZgh4Go3iTk/hqdefault.jpg" alt="DevLog - RefactorIA" width="100%"></a><br><sub><code>refactoria devs</code> · 5 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=jZgh4Go3iTk">DevLog - RefactorIA</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=l6096cIQ_8Q"><img src="https://i.ytimg.com/vi/l6096cIQ_8Q/hqdefault.jpg" alt="DevLog - RefactorIA" width="100%"></a><br><sub><code>refactoria devs</code> · 5 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=l6096cIQ_8Q">DevLog - RefactorIA</a></td>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=8cne1bF3Aqk"><img src="https://i.ytimg.com/vi/8cne1bF3Aqk/hqdefault.jpg" alt="Product engineering y soft skills: lo que va a valer con IA" width="100%"></a><br><sub><code>refactoria devs</code> · 4 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=8cne1bF3Aqk">Product engineering y soft skills: lo que va a valer con IA</a></td>
 </tr>
 </table>
 <!-- videos:end -->
 
-[`refactoria.dev`](https://refactoria.dev) · [`youtube/labs`](https://www.youtube.com/@RefactorIA) laboratorios e integraciones con evidencia · [`youtube/devs`](https://www.youtube.com/@RefactorIADevs) práctica profesional y arquitectura · [`discord`](https://discord.gg/PT5EHv6nMM) la comunidad, día a día · [`github/refactor-ia`](https://github.com/refactor-ia) repositorios
+[`refactoria.dev`](https://refactoria.dev) · [`youtube`](https://www.youtube.com/@RefactorIADevs) práctica profesional, arquitectura e IA · [`discord`](https://discord.gg/PT5EHv6nMM) la comunidad, día a día · [`github/refactor-ia`](https://github.com/refactor-ia) repositorios
 
 ## Trabajemos.
 

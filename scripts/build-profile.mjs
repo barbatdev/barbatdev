@@ -205,7 +205,6 @@ ${stats.map(([v, l], i) => {
 
 // ---- README blocks ----
 const CHANNELS = [
-  { id: "UCKmxvQBWXbN2UOpPVmxAOJQ", name: "RefactorIA Labs" },
   { id: "UC7GZzyf9BMjMnXoYxsGWAxQ", name: "RefactorIA Devs" },
 ];
 const md = (s) => String(s).replace(/[\\[\]<>|*_`]/g, (c) => `\\${c}`);
@@ -218,7 +217,7 @@ async function videos(ch) {
     title: e.match(/<title>([^<]+)/)?.[1]?.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&"),
     published: e.match(/<published>([^<]+)/)?.[1],
   }));
-  const long = entries.filter((v) => v.id && v.title && !/#shorts/i.test(v.title)).slice(0, 2);
+  const long = entries.filter((v) => v.id && v.title && !/#shorts/i.test(v.title)).slice(0, 4);
   if (!long.length) throw new Error(`No videos parsed for ${ch.name}`);
   return long.map((v) => ({ ...v, channel: ch.name }));
 }
