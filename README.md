@@ -23,6 +23,8 @@ Trabajo público, verificable commit a commit. Los números se actualizan cada d
   <a href="https://github.com/Gentleman-Programming/gentle-ai"><img src="assets/projects/gentle-ai.svg" alt="Gentle-AI: posición como contribuidor, commits y estrellas" width="32%"></a>
   <a href="https://github.com/Gentleman-Programming/gentle-shell"><img src="assets/projects/gentle-shell.svg" alt="Gentle-Shell: posición como contribuidor, commits y estrellas" width="32%"></a>
   <a href="https://github.com/Gentleman-Programming/engram"><img src="assets/projects/engram.svg" alt="Engram: posición como contribuidor, commits y estrellas" width="32%"></a>
+  <a href="https://github.com/refactor-ia/cortex"><img src="assets/projects/cortex.svg" alt="Cortex: posición como contribuidor, commits y estrellas" width="32%"></a>
+  <a href="https://github.com/Gentleman-Programming/gentle-shell-gpui"><img src="assets/projects/gentle-shell-gpui.svg" alt="Gentle-Shell GPUI: posición como contribuidor, commits y estrellas" width="32%"></a>
 </p>
 
 Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompaño la adopción de su plataforma de modelos para agentes en la comunidad hispanohablante.
@@ -30,11 +32,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
-- [docs(verification): record the published beta2 and beta3 release evidence](https://github.com/refactor-ia/cortex/pull/503) <sub><code>refactor-ia/cortex</code> · 9 dic 2026</sub>
-- [CI de macOS: tests de Rust y Baseline en macos-14 (#241)](https://github.com/egdev6/antena/pull/408) <sub><code>egdev6/antena</code> · 9 dic 2026</sub>
+- [Tests macOS: viewport determinista, medición tras swap de fuente y settle del welcome (#407)](https://github.com/egdev6/antena/pull/414) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
+- [Baseline macOS: guards CLI vía symlinks, skip APFS y fixtures (#407)](https://github.com/egdev6/antena/pull/413) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
+- [held-recovery: resolver symlinks de sistema en ancestros de la base (#406)](https://github.com/egdev6/antena/pull/412) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
+- [feat: add Hermes Agent runtime target for skill installs](https://github.com/refactor-ia/cortex/pull/497) <sub><code>refactor-ia/cortex</code> · 9 dic 2026</sub>
 - [feat(constitution): lifecycle reporting, uninstall protection and amendment docs](https://github.com/refactor-ia/cortex/pull/501) <sub><code>refactor-ia/cortex</code> · 9 dic 2026</sub>
-- [feat(constitution): project constitution guidance to every runtime](https://github.com/refactor-ia/cortex/pull/500) <sub><code>refactor-ia/cortex</code> · 9 dic 2026</sub>
-- [feat(constitution): read project constitution v1 with read/not\_available/conflict](https://github.com/refactor-ia/cortex/pull/499) <sub><code>refactor-ia/cortex</code> · 9 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.

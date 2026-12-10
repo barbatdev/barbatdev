@@ -153,6 +153,8 @@ const PROJECTS = [
   { repo: "Gentleman-Programming/gentle-ai", name: "Gentle-AI™", desc: "Disciplina de ingeniería para agentes de código." },
   { repo: "Gentleman-Programming/gentle-shell", name: "Gentle-Shell™", desc: "Shell para trabajo controlado con agentes." },
   { repo: "Gentleman-Programming/engram", name: "Engram™", desc: "Memoria persistente para agentes de código." },
+  { repo: "refactor-ia/cortex", name: "Cortex", desc: "Capacidades curadas para Pi, OpenCode y Claude Code." },
+  { repo: "Gentleman-Programming/gentle-shell-gpui", name: "Gentle-Shell™ GPUI", desc: "App de escritorio nativa en Rust + GPUI." },
 ];
 
 async function rest(path) {
