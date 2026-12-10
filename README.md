@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/uruguay.md#barbatdev"><img src="assets/hero.svg" alt="Juan Barbat: ranking de contribuciones públicas en Uruguay, actualizado cada día. Maintainer de Gentle-AI, embajador de NaN.Builders y RefactorIA." width="960"></a>
+  <a href="https://committers.top/uruguay_public"><img src="assets/hero.svg" alt="Juan Barbat: ranking de contribuciones públicas en Uruguay, actualizado cada día. Maintainer de Gentle-AI, embajador de NaN.Builders y RefactorIA." width="960"></a>
 </p>
 
 <p align="center">
@@ -25,6 +25,7 @@ Trabajo público, verificable commit a commit. Los números se actualizan cada d
   <a href="https://github.com/Gentleman-Programming/engram"><img src="assets/projects/engram.svg" alt="Engram: posición como contribuidor, commits y estrellas" width="32%"></a>
   <a href="https://github.com/refactor-ia/cortex"><img src="assets/projects/cortex.svg" alt="Cortex: posición como contribuidor, commits y estrellas" width="32%"></a>
   <a href="https://github.com/Gentleman-Programming/gentle-shell-gpui"><img src="assets/projects/gentle-shell-gpui.svg" alt="Gentle-Shell GPUI: posición como contribuidor, commits y estrellas" width="32%"></a>
+  <a href="https://github.com/egdev6/antena"><img src="assets/projects/antena.svg" alt="Antena: posición como contribuidor, commits y estrellas" width="32%"></a>
 </p>
 
 Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompaño la adopción de su plataforma de modelos para agentes en la comunidad hispanohablante.
@@ -32,11 +33,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
+- [Release macOS: jobs por plataforma y latest.json de 3 plataformas (#245)](https://github.com/egdev6/antena/pull/416) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
+- [Validación macOS: guía de instalación/actualización desde el .dmg (#246)](https://github.com/egdev6/antena/pull/417) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
+- [Comportamiento nativo de macOS: Dock/reopen, tray de plantilla, prompter Retina (#243)](https://github.com/egdev6/antena/pull/415) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
+- [App universal de macOS con sidecar oficial de Node (#242)](https://github.com/egdev6/antena/pull/409) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
 - [Tests macOS: viewport determinista, medición tras swap de fuente y settle del welcome (#407)](https://github.com/egdev6/antena/pull/414) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
-- [Baseline macOS: guards CLI vía symlinks, skip APFS y fixtures (#407)](https://github.com/egdev6/antena/pull/413) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
-- [held-recovery: resolver symlinks de sistema en ancestros de la base (#406)](https://github.com/egdev6/antena/pull/412) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
-- [feat: add Hermes Agent runtime target for skill installs](https://github.com/refactor-ia/cortex/pull/497) <sub><code>refactor-ia/cortex</code> · 9 dic 2026</sub>
-- [feat(constitution): lifecycle reporting, uninstall protection and amendment docs](https://github.com/refactor-ia/cortex/pull/501) <sub><code>refactor-ia/cortex</code> · 9 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.

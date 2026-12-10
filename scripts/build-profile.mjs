@@ -35,12 +35,15 @@ async function text(url) {
 }
 
 async function rank() {
-  const svg = await text(`https://raw.githubusercontent.com/gayanvoice/top-github-users-ranking/main/svg/${COUNTRY}/${USER}.svg`);
-  const pos = Number(svg.match(/Rank (\d+)/)?.[1]);
-  const md = await text(`https://raw.githubusercontent.com/gayanvoice/top-github-users/main/markdown/public_contributions/${COUNTRY}.md`);
-  const total = Number(md.match(/There are `(\d+) users`/)?.[1]);
-  if (!pos || !total) throw new Error("Could not parse the gayanvoice rank");
-  return { pos, total };
+  // committers.top ranks against the real country population and refreshes daily.
+  // user_public is the public-contributions ranking, the same metric the hero shows.
+  const data = JSON.parse(await text(`https://committers.top/rank_only/${COUNTRY}.json`));
+  const idx = (data.user_public ?? []).indexOf(USER);
+  if (idx < 0) throw new Error(`${USER} is not in the committers.top ${COUNTRY} ranking`);
+  const html = await text(`https://committers.top/${COUNTRY}_public`);
+  const total = Number(html.match(/There are\s*<b>([\d,]+)<\/b>\s*total users/)?.[1]?.replace(/,/g, ""));
+  if (!total) throw new Error("Could not parse the committers.top population");
+  return { pos: idx + 1, total };
 }
 
 async function activity() {
@@ -155,6 +158,7 @@ const PROJECTS = [
   { repo: "Gentleman-Programming/engram", name: "Engram™", desc: "Memoria persistente para agentes de código." },
   { repo: "refactor-ia/cortex", name: "Cortex", desc: "Capacidades curadas para Pi, OpenCode y Claude Code." },
   { repo: "Gentleman-Programming/gentle-shell-gpui", name: "Gentle-Shell™ GPUI", desc: "App de escritorio nativa en Rust + GPUI." },
+  { repo: "egdev6/antena", name: "Antena", desc: "Alerts, bot y widgets para Meld Studio vía MCP." },
 ];
 
 async function rest(path) {
@@ -182,8 +186,8 @@ function renderCard(c) {
   for (const w of words) { const l = lines.length - 1; if ((lines[l] + " " + w).trim().length > 30 && lines[l]) lines.push(w); else lines[l] = (lines[l] + " " + w).trim(); }
   const stats = [
     c.pos ? [`#${c.pos}`, "contribuidor"] : null,
-    [fmt(c.commits), "commits"],
-    [fmt(c.stars), "estrellas"],
+    [fmt(c.commits), c.commits === 1 ? "commit" : "commits"],
+    [fmt(c.stars), c.stars === 1 ? "estrella" : "estrellas"],
   ].filter(Boolean);
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" role="img" aria-labelledby="t">
 <title id="t">${esc(c.name)}: ${stats.map(([v, l]) => `${v} ${l}`).join(", ")}</title>
