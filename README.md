@@ -33,11 +33,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
+- [feat(profiles): Use in this session binds unsaved edits as a private snapshot (#3840)](https://github.com/Gentleman-Programming/gentle-shell/pull/3844) <sub><code>Gentleman-Programming/gentle-shell</code> · 10 dic 2026</sub>
+- [feat(profiles): record a private snapshot as a v1-additive explicit choice (#3840)](https://github.com/Gentleman-Programming/gentle-shell/pull/3843) <sub><code>Gentleman-Programming/gentle-shell</code> · 10 dic 2026</sub>
 - [Release macOS: jobs por plataforma y latest.json de 3 plataformas (#245)](https://github.com/egdev6/antena/pull/416) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
 - [Validación macOS: guía de instalación/actualización desde el .dmg (#246)](https://github.com/egdev6/antena/pull/417) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
 - [Comportamiento nativo de macOS: Dock/reopen, tray de plantilla, prompter Retina (#243)](https://github.com/egdev6/antena/pull/415) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
-- [App universal de macOS con sidecar oficial de Node (#242)](https://github.com/egdev6/antena/pull/409) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
-- [Tests macOS: viewport determinista, medición tras swap de fuente y settle del welcome (#407)](https://github.com/egdev6/antena/pull/414) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.
