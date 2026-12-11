@@ -33,11 +33,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
-- [feat(profiles): Use in this session binds unsaved edits as a private snapshot (#3840)](https://github.com/Gentleman-Programming/gentle-shell/pull/3844) <sub><code>Gentleman-Programming/gentle-shell</code> · 10 dic 2026</sub>
-- [feat(profiles): record a private snapshot as a v1-additive explicit choice (#3840)](https://github.com/Gentleman-Programming/gentle-shell/pull/3843) <sub><code>Gentleman-Programming/gentle-shell</code> · 10 dic 2026</sub>
-- [Release macOS: jobs por plataforma y latest.json de 3 plataformas (#245)](https://github.com/egdev6/antena/pull/416) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
-- [Validación macOS: guía de instalación/actualización desde el .dmg (#246)](https://github.com/egdev6/antena/pull/417) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
-- [Comportamiento nativo de macOS: Dock/reopen, tray de plantilla, prompter Retina (#243)](https://github.com/egdev6/antena/pull/415) <sub><code>egdev6/antena</code> · 10 dic 2026</sub>
+- [docs(verification): record the approved size exception in the beta4 evidence](https://github.com/refactor-ia/cortex/pull/525) <sub><code>refactor-ia/cortex</code> · 11 dic 2026</sub>
+- [feat(qa): add finding identities, exact dedupe and minority-preserving aggregation](https://github.com/refactor-ia/cortex/pull/517) <sub><code>refactor-ia/cortex</code> · 11 dic 2026</sub>
+- [docs(verification): record per-combination capability invocation evidence for beta4](https://github.com/refactor-ia/cortex/pull/523) <sub><code>refactor-ia/cortex</code> · 11 dic 2026</sub>
+- [fix(session): a plain transcript click hands focus back to the composer](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/807) <sub><code>Gentleman-Programming/gentle-shell-gpui</code> · 11 dic 2026</sub>
+- [docs(verification): record the published beta4 release evidence](https://github.com/refactor-ia/cortex/pull/521) <sub><code>refactor-ia/cortex</code> · 11 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.
@@ -47,12 +47,12 @@ Comunidad en español para developers que migran hacia stacks modernos e integra
 <!-- videos:start -->
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=JQukS3AZqTI"><img src="https://i.ytimg.com/vi/JQukS3AZqTI/hqdefault.jpg" alt="Off-topic del live: topless, chorizo y un brazo con látigo" width="100%"></a><br><sub><code>refactoria devs</code> · 11 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=JQukS3AZqTI">Off-topic del live: topless, chorizo y un brazo con látigo</a></td>
 <td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=AnK9X-dOg-w"><img src="https://i.ytimg.com/vi/AnK9X-dOg-w/hqdefault.jpg" alt="El live más accidentado: OBS, YouTube y dos cortes de luz" width="100%"></a><br><sub><code>refactoria devs</code> · 9 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=AnK9X-dOg-w">El live más accidentado: OBS, YouTube y dos cortes de luz</a></td>
-<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=t-bQJKPutig"><img src="https://i.ytimg.com/vi/t-bQJKPutig/hqdefault.jpg" alt="Sueldos, recruiters y carrera en IT: lo que no te dicen" width="100%"></a><br><sub><code>refactoria devs</code> · 7 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=t-bQJKPutig">Sueldos, recruiters y carrera en IT: lo que no te dicen</a></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=t-bQJKPutig"><img src="https://i.ytimg.com/vi/t-bQJKPutig/hqdefault.jpg" alt="Sueldos, recruiters y carrera en IT: lo que no te dicen" width="100%"></a><br><sub><code>refactoria devs</code> · 7 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=t-bQJKPutig">Sueldos, recruiters y carrera en IT: lo que no te dicen</a></td>
 <td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=jZgh4Go3iTk"><img src="https://i.ytimg.com/vi/jZgh4Go3iTk/hqdefault.jpg" alt="DevLog - RefactorIA" width="100%"></a><br><sub><code>refactoria devs</code> · 5 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=jZgh4Go3iTk">DevLog - RefactorIA</a></td>
-<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=l6096cIQ_8Q"><img src="https://i.ytimg.com/vi/l6096cIQ_8Q/hqdefault.jpg" alt="DevLog - RefactorIA" width="100%"></a><br><sub><code>refactoria devs</code> · 5 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=l6096cIQ_8Q">DevLog - RefactorIA</a></td>
 </tr>
 </table>
 <!-- videos:end -->
