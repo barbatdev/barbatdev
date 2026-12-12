@@ -33,11 +33,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
-- [docs(verification): record the approved size exception in the beta4 evidence](https://github.com/refactor-ia/cortex/pull/525) <sub><code>refactor-ia/cortex</code> · 11 dic 2026</sub>
+- [fix(profiles): a profiles screen no longer overwrites another session's saved change](https://github.com/Gentleman-Programming/gentle-shell/pull/3852) <sub><code>Gentleman-Programming/gentle-shell</code> · 12 dic 2026</sub>
 - [feat(qa): add finding identities, exact dedupe and minority-preserving aggregation](https://github.com/refactor-ia/cortex/pull/517) <sub><code>refactor-ia/cortex</code> · 11 dic 2026</sub>
-- [docs(verification): record per-combination capability invocation evidence for beta4](https://github.com/refactor-ia/cortex/pull/523) <sub><code>refactor-ia/cortex</code> · 11 dic 2026</sub>
-- [fix(session): a plain transcript click hands focus back to the composer](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/807) <sub><code>Gentleman-Programming/gentle-shell-gpui</code> · 11 dic 2026</sub>
+- [test(qa): pin the boundaries of the criteria resolution](https://github.com/refactor-ia/cortex/pull/519) <sub><code>refactor-ia/cortex</code> · 11 dic 2026</sub>
 - [docs(verification): record the published beta4 release evidence](https://github.com/refactor-ia/cortex/pull/521) <sub><code>refactor-ia/cortex</code> · 11 dic 2026</sub>
+- [docs(verification): record per-combination capability invocation evidence for beta4](https://github.com/refactor-ia/cortex/pull/523) <sub><code>refactor-ia/cortex</code> · 11 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.
