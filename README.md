@@ -33,11 +33,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
+- [feat(profiles): Make default asks which version](https://github.com/Gentleman-Programming/gentle-shell/pull/3951) <sub><code>Gentleman-Programming/gentle-shell</code> · 18 dic 2026</sub>
+- [feat(profiles): r reverts the shown tab](https://github.com/Gentleman-Programming/gentle-shell/pull/3950) <sub><code>Gentleman-Programming/gentle-shell</code> · 18 dic 2026</sub>
+- [feat(profiles): show the private snapshot on its session tab](https://github.com/Gentleman-Programming/gentle-shell/pull/3949) <sub><code>Gentleman-Programming/gentle-shell</code> · 18 dic 2026</sub>
+- [feat(profiles): keep per-session tab drafts across panel visits](https://github.com/Gentleman-Programming/gentle-shell/pull/3948) <sub><code>Gentleman-Programming/gentle-shell</code> · 18 dic 2026</sub>
 - [fix(profiles): guard default refresh on Save and switch and keep missing models.json absent on failure](https://github.com/Gentleman-Programming/gentle-shell/pull/3943) <sub><code>Gentleman-Programming/gentle-shell</code> · 16 dic 2026</sub>
-- [fix(nan): omit the output token limit on GLM 5.4 requests](https://github.com/Gentleman-Programming/gentle-shell/pull/3927) <sub><code>Gentleman-Programming/gentle-shell</code> · 15 dic 2026</sub>
-- [fix(profiles): a profiles screen no longer overwrites another session's saved change](https://github.com/Gentleman-Programming/gentle-shell/pull/3852) <sub><code>Gentleman-Programming/gentle-shell</code> · 12 dic 2026</sub>
-- [feat(qa): add finding identities, exact dedupe and minority-preserving aggregation](https://github.com/refactor-ia/cortex/pull/517) <sub><code>refactor-ia/cortex</code> · 11 dic 2026</sub>
-- [test(qa): pin the boundaries of the criteria resolution](https://github.com/refactor-ia/cortex/pull/519) <sub><code>refactor-ia/cortex</code> · 11 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.
