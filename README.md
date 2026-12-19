@@ -33,11 +33,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
+- [feat(profiles): check the snapshot source before saving and add Save as](https://github.com/Gentleman-Programming/gentle-shell/pull/3989) <sub><code>Gentleman-Programming/gentle-shell</code> · 19 dic 2026</sub>
 - [feat(profiles): Make default asks which version](https://github.com/Gentleman-Programming/gentle-shell/pull/3951) <sub><code>Gentleman-Programming/gentle-shell</code> · 18 dic 2026</sub>
 - [feat(profiles): r reverts the shown tab](https://github.com/Gentleman-Programming/gentle-shell/pull/3950) <sub><code>Gentleman-Programming/gentle-shell</code> · 18 dic 2026</sub>
 - [feat(profiles): show the private snapshot on its session tab](https://github.com/Gentleman-Programming/gentle-shell/pull/3949) <sub><code>Gentleman-Programming/gentle-shell</code> · 18 dic 2026</sub>
 - [feat(profiles): keep per-session tab drafts across panel visits](https://github.com/Gentleman-Programming/gentle-shell/pull/3948) <sub><code>Gentleman-Programming/gentle-shell</code> · 18 dic 2026</sub>
-- [fix(profiles): guard default refresh on Save and switch and keep missing models.json absent on failure](https://github.com/Gentleman-Programming/gentle-shell/pull/3943) <sub><code>Gentleman-Programming/gentle-shell</code> · 16 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.
