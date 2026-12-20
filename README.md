@@ -33,11 +33,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
-- [feat(profiles): check the snapshot source before saving and add Save as](https://github.com/Gentleman-Programming/gentle-shell/pull/3989) <sub><code>Gentleman-Programming/gentle-shell</code> · 19 dic 2026</sub>
-- [feat(profiles): Make default asks which version](https://github.com/Gentleman-Programming/gentle-shell/pull/3951) <sub><code>Gentleman-Programming/gentle-shell</code> · 18 dic 2026</sub>
-- [feat(profiles): r reverts the shown tab](https://github.com/Gentleman-Programming/gentle-shell/pull/3950) <sub><code>Gentleman-Programming/gentle-shell</code> · 18 dic 2026</sub>
-- [feat(profiles): show the private snapshot on its session tab](https://github.com/Gentleman-Programming/gentle-shell/pull/3949) <sub><code>Gentleman-Programming/gentle-shell</code> · 18 dic 2026</sub>
-- [feat(profiles): keep per-session tab drafts across panel visits](https://github.com/Gentleman-Programming/gentle-shell/pull/3948) <sub><code>Gentleman-Programming/gentle-shell</code> · 18 dic 2026</sub>
+- [fix(profiles): clarify refresh and pinned Make default wording](https://github.com/Gentleman-Programming/gentle-shell/pull/4006) <sub><code>Gentleman-Programming/gentle-shell</code> · 20 dic 2026</sub>
+- [feat(intercom): LAN peer messaging between running sessions (#3664) — chain tracker](https://github.com/Gentleman-Programming/gentle-shell/pull/3761) <sub><code>Gentleman-Programming/gentle-shell</code> · 19 dic 2026</sub>
+- [feat(serve): vendor auth, TLS and HTTP helpers from #3529 (#3664, slice 2/6)](https://github.com/Gentleman-Programming/gentle-shell/pull/3763) <sub><code>Gentleman-Programming/gentle-shell</code> · 19 dic 2026</sub>
+- [feat(intercom): the LAN bridge core, list and send only (#3664, slice 3/6)](https://github.com/Gentleman-Programming/gentle-shell/pull/3764) <sub><code>Gentleman-Programming/gentle-shell</code> · 19 dic 2026</sub>
+- [feat(intercom): linked-machine configuration and the peer guide (#3664, slice 4/6)](https://github.com/Gentleman-Programming/gentle-shell/pull/3765) <sub><code>Gentleman-Programming/gentle-shell</code> · 19 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.
