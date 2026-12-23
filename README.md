@@ -33,11 +33,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
+- [fix(profiles): refuse a stale Make default before asking to confirm](https://github.com/Gentleman-Programming/gentle-shell/pull/4054) <sub><code>Gentleman-Programming/gentle-shell</code> · 23 dic 2026</sub>
+- [fix(profiles): fixes from the B4 acceptance run](https://github.com/Gentleman-Programming/gentle-shell/pull/4037) <sub><code>Gentleman-Programming/gentle-shell</code> · 22 dic 2026</sub>
 - [refactor(themes): move the pure theme model into gentle-core (no behavior change)](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/966) <sub><code>Gentleman-Programming/gentle-shell-gpui</code> · 21 dic 2026</sub>
 - [feat(profiles): compare the shown table with its saved definition](https://github.com/Gentleman-Programming/gentle-shell/pull/4022) <sub><code>Gentleman-Programming/gentle-shell</code> · 21 dic 2026</sub>
 - [fix(profiles): clarify refresh and pinned Make default wording](https://github.com/Gentleman-Programming/gentle-shell/pull/4006) <sub><code>Gentleman-Programming/gentle-shell</code> · 20 dic 2026</sub>
-- [feat(intercom): LAN peer messaging between running sessions (#3664) — chain tracker](https://github.com/Gentleman-Programming/gentle-shell/pull/3761) <sub><code>Gentleman-Programming/gentle-shell</code> · 19 dic 2026</sub>
-- [feat(serve): vendor auth, TLS and HTTP helpers from #3529 (#3664, slice 2/6)](https://github.com/Gentleman-Programming/gentle-shell/pull/3763) <sub><code>Gentleman-Programming/gentle-shell</code> · 19 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.
