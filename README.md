@@ -33,11 +33,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
+- [fix(profiles): let --model win over the profile's orchestrator at startup](https://github.com/Gentleman-Programming/gentle-shell/pull/4082) <sub><code>Gentleman-Programming/gentle-shell</code> · 23 dic 2026</sub>
 - [fix(profiles): refuse a stale Make default before asking to confirm](https://github.com/Gentleman-Programming/gentle-shell/pull/4054) <sub><code>Gentleman-Programming/gentle-shell</code> · 23 dic 2026</sub>
 - [fix(profiles): fixes from the B4 acceptance run](https://github.com/Gentleman-Programming/gentle-shell/pull/4037) <sub><code>Gentleman-Programming/gentle-shell</code> · 22 dic 2026</sub>
 - [refactor(themes): move the pure theme model into gentle-core (no behavior change)](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/966) <sub><code>Gentleman-Programming/gentle-shell-gpui</code> · 21 dic 2026</sub>
 - [feat(profiles): compare the shown table with its saved definition](https://github.com/Gentleman-Programming/gentle-shell/pull/4022) <sub><code>Gentleman-Programming/gentle-shell</code> · 21 dic 2026</sub>
-- [fix(profiles): clarify refresh and pinned Make default wording](https://github.com/Gentleman-Programming/gentle-shell/pull/4006) <sub><code>Gentleman-Programming/gentle-shell</code> · 20 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.
@@ -47,12 +47,12 @@ Comunidad en español para developers que migran hacia stacks modernos e integra
 <!-- videos:start -->
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=WFZlMRBh0JY"><img src="https://i.ytimg.com/vi/WFZlMRBh0JY/hqdefault.jpg" alt="267 algoritmos en 37 ms: cuándo NO poner IA" width="100%"></a><br><sub><code>refactoria devs</code> · 23 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=WFZlMRBh0JY">267 algoritmos en 37 ms: cuándo NO poner IA</a></td>
 <td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=JQukS3AZqTI"><img src="https://i.ytimg.com/vi/JQukS3AZqTI/hqdefault.jpg" alt="Off-topic del live: topless, chorizo y un brazo con látigo" width="100%"></a><br><sub><code>refactoria devs</code> · 11 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=JQukS3AZqTI">Off-topic del live: topless, chorizo y un brazo con látigo</a></td>
-<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=AnK9X-dOg-w"><img src="https://i.ytimg.com/vi/AnK9X-dOg-w/hqdefault.jpg" alt="El live más accidentado: OBS, YouTube y dos cortes de luz" width="100%"></a><br><sub><code>refactoria devs</code> · 9 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=AnK9X-dOg-w">El live más accidentado: OBS, YouTube y dos cortes de luz</a></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=AnK9X-dOg-w"><img src="https://i.ytimg.com/vi/AnK9X-dOg-w/hqdefault.jpg" alt="El live más accidentado: OBS, YouTube y dos cortes de luz" width="100%"></a><br><sub><code>refactoria devs</code> · 9 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=AnK9X-dOg-w">El live más accidentado: OBS, YouTube y dos cortes de luz</a></td>
 <td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=t-bQJKPutig"><img src="https://i.ytimg.com/vi/t-bQJKPutig/hqdefault.jpg" alt="Sueldos, recruiters y carrera en IT: lo que no te dicen" width="100%"></a><br><sub><code>refactoria devs</code> · 7 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=t-bQJKPutig">Sueldos, recruiters y carrera en IT: lo que no te dicen</a></td>
-<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=jZgh4Go3iTk"><img src="https://i.ytimg.com/vi/jZgh4Go3iTk/hqdefault.jpg" alt="DevLog - RefactorIA" width="100%"></a><br><sub><code>refactoria devs</code> · 5 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=jZgh4Go3iTk">DevLog - RefactorIA</a></td>
 </tr>
 </table>
 <!-- videos:end -->
