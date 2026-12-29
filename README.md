@@ -33,11 +33,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
+- [docs(verification): record the Pi backend parity evidence for E11](https://github.com/refactor-ia/cortex/pull/528) <sub><code>refactor-ia/cortex</code> · 28 dic 2026</sub>
+- [fix(profiles): say when a session profile sets no agent models](https://github.com/Gentleman-Programming/gentle-shell/pull/4134) <sub><code>Gentleman-Programming/gentle-shell</code> · 28 dic 2026</sub>
 - [fix(profiles): let --model win over the profile's orchestrator at startup](https://github.com/Gentleman-Programming/gentle-shell/pull/4082) <sub><code>Gentleman-Programming/gentle-shell</code> · 23 dic 2026</sub>
 - [fix(profiles): refuse a stale Make default before asking to confirm](https://github.com/Gentleman-Programming/gentle-shell/pull/4054) <sub><code>Gentleman-Programming/gentle-shell</code> · 23 dic 2026</sub>
 - [fix(profiles): fixes from the B4 acceptance run](https://github.com/Gentleman-Programming/gentle-shell/pull/4037) <sub><code>Gentleman-Programming/gentle-shell</code> · 22 dic 2026</sub>
-- [refactor(themes): move the pure theme model into gentle-core (no behavior change)](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/966) <sub><code>Gentleman-Programming/gentle-shell-gpui</code> · 21 dic 2026</sub>
-- [feat(profiles): compare the shown table with its saved definition](https://github.com/Gentleman-Programming/gentle-shell/pull/4022) <sub><code>Gentleman-Programming/gentle-shell</code> · 21 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.
