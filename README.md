@@ -33,11 +33,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
-- [docs(verification): record the Pi backend parity evidence for E11](https://github.com/refactor-ia/cortex/pull/528) <sub><code>refactor-ia/cortex</code> · 28 dic 2026</sub>
-- [fix(profiles): say when a session profile sets no agent models](https://github.com/Gentleman-Programming/gentle-shell/pull/4134) <sub><code>Gentleman-Programming/gentle-shell</code> · 28 dic 2026</sub>
-- [fix(profiles): let --model win over the profile's orchestrator at startup](https://github.com/Gentleman-Programming/gentle-shell/pull/4082) <sub><code>Gentleman-Programming/gentle-shell</code> · 23 dic 2026</sub>
-- [fix(profiles): refuse a stale Make default before asking to confirm](https://github.com/Gentleman-Programming/gentle-shell/pull/4054) <sub><code>Gentleman-Programming/gentle-shell</code> · 23 dic 2026</sub>
-- [fix(profiles): fixes from the B4 acceptance run](https://github.com/Gentleman-Programming/gentle-shell/pull/4037) <sub><code>Gentleman-Programming/gentle-shell</code> · 22 dic 2026</sub>
+- [feat: la cámara va sola a lo que se graba](https://github.com/refactor-ia/boopcap/pull/19) <sub><code>refactor-ia/boopcap</code> · 30 dic 2026</sub>
+- [docs(design): publish the evidence-first reference example](https://github.com/refactor-ia/cortex/pull/546) <sub><code>refactor-ia/cortex</code> · 29 dic 2026</sub>
+- [docs(verification): record the published beta5 release evidence](https://github.com/refactor-ia/cortex/pull/548) <sub><code>refactor-ia/cortex</code> · 29 dic 2026</sub>
+- [fix(cli): refuse an empty --hermes-profile value](https://github.com/refactor-ia/cortex/pull/550) <sub><code>refactor-ia/cortex</code> · 29 dic 2026</sub>
+- [test(filetxn): cover the directory identity helper on Unix](https://github.com/refactor-ia/cortex/pull/553) <sub><code>refactor-ia/cortex</code> · 29 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.
