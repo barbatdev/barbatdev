@@ -33,11 +33,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
-- [feat: la cámara va sola a lo que se graba](https://github.com/refactor-ia/boopcap/pull/19) <sub><code>refactor-ia/boopcap</code> · 30 dic 2026</sub>
-- [docs(design): publish the evidence-first reference example](https://github.com/refactor-ia/cortex/pull/546) <sub><code>refactor-ia/cortex</code> · 29 dic 2026</sub>
-- [docs(verification): record the published beta5 release evidence](https://github.com/refactor-ia/cortex/pull/548) <sub><code>refactor-ia/cortex</code> · 29 dic 2026</sub>
-- [fix(cli): refuse an empty --hermes-profile value](https://github.com/refactor-ia/cortex/pull/550) <sub><code>refactor-ia/cortex</code> · 29 dic 2026</sub>
-- [test(filetxn): cover the directory identity helper on Unix](https://github.com/refactor-ia/cortex/pull/553) <sub><code>refactor-ia/cortex</code> · 29 dic 2026</sub>
+- [feat: galería de grabaciones y capturas](https://github.com/refactor-ia/boopcap/pull/37) <sub><code>refactor-ia/boopcap</code> · 31 dic 2026</sub>
+- [feat: estirar y ajustar las marcas del editor](https://github.com/refactor-ia/boopcap/pull/35) <sub><code>refactor-ia/boopcap</code> · 31 dic 2026</sub>
+- [feat: bloque fluo, difuminado, relleno y trazo con presión](https://github.com/refactor-ia/boopcap/pull/33) <sub><code>refactor-ia/boopcap</code> · 31 dic 2026</sub>
+- [feat: bloque fluo, difuminado, relleno y trazo con presión](https://github.com/refactor-ia/boopcap/pull/42) <sub><code>refactor-ia/boopcap</code> · 31 dic 2026</sub>
+- [feat: preferencias de guardado y color de la barra](https://github.com/refactor-ia/boopcap/pull/32) <sub><code>refactor-ia/boopcap</code> · 31 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.
@@ -47,12 +47,12 @@ Comunidad en español para developers que migran hacia stacks modernos e integra
 <!-- videos:start -->
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=6CLvaDGqEG8"><img src="https://i.ytimg.com/vi/6CLvaDGqEG8/hqdefault.jpg" alt="Que laburen los que cuestan poco: un perfil multi-modelo" width="100%"></a><br><sub><code>refactoria devs</code> · 30 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=6CLvaDGqEG8">Que laburen los que cuestan poco: un perfil multi-modelo</a></td>
 <td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=WFZlMRBh0JY"><img src="https://i.ytimg.com/vi/WFZlMRBh0JY/hqdefault.jpg" alt="267 algoritmos en 37 ms: cuándo NO poner IA" width="100%"></a><br><sub><code>refactoria devs</code> · 23 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=WFZlMRBh0JY">267 algoritmos en 37 ms: cuándo NO poner IA</a></td>
-<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=JQukS3AZqTI"><img src="https://i.ytimg.com/vi/JQukS3AZqTI/hqdefault.jpg" alt="Off-topic del live: topless, chorizo y un brazo con látigo" width="100%"></a><br><sub><code>refactoria devs</code> · 11 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=JQukS3AZqTI">Off-topic del live: topless, chorizo y un brazo con látigo</a></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=JQukS3AZqTI"><img src="https://i.ytimg.com/vi/JQukS3AZqTI/hqdefault.jpg" alt="Off-topic del live: topless, chorizo y un brazo con látigo" width="100%"></a><br><sub><code>refactoria devs</code> · 11 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=JQukS3AZqTI">Off-topic del live: topless, chorizo y un brazo con látigo</a></td>
 <td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=AnK9X-dOg-w"><img src="https://i.ytimg.com/vi/AnK9X-dOg-w/hqdefault.jpg" alt="El live más accidentado: OBS, YouTube y dos cortes de luz" width="100%"></a><br><sub><code>refactoria devs</code> · 9 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=AnK9X-dOg-w">El live más accidentado: OBS, YouTube y dos cortes de luz</a></td>
-<td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=t-bQJKPutig"><img src="https://i.ytimg.com/vi/t-bQJKPutig/hqdefault.jpg" alt="Sueldos, recruiters y carrera en IT: lo que no te dicen" width="100%"></a><br><sub><code>refactoria devs</code> · 7 dic 2026</sub><br><a href="https://www.youtube.com/watch?v=t-bQJKPutig">Sueldos, recruiters y carrera en IT: lo que no te dicen</a></td>
 </tr>
 </table>
 <!-- videos:end -->
