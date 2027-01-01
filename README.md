@@ -33,11 +33,11 @@ Como [embajador de NaN.Builders](https://cloud.nan.builders/r/VNJPBRVM) acompañ
 ### Últimos PRs mergeados.
 
 <!-- prs:start -->
-- [feat: galería de grabaciones y capturas](https://github.com/refactor-ia/boopcap/pull/37) <sub><code>refactor-ia/boopcap</code> · 31 dic 2026</sub>
-- [feat: estirar y ajustar las marcas del editor](https://github.com/refactor-ia/boopcap/pull/35) <sub><code>refactor-ia/boopcap</code> · 31 dic 2026</sub>
-- [feat: bloque fluo, difuminado, relleno y trazo con presión](https://github.com/refactor-ia/boopcap/pull/33) <sub><code>refactor-ia/boopcap</code> · 31 dic 2026</sub>
+- [feat: handwritten readings and doubtful times](https://github.com/refactor-ia/libretita/pull/67) <sub><code>refactor-ia/libretita</code> · 1 ene 2027</sub>
 - [feat: bloque fluo, difuminado, relleno y trazo con presión](https://github.com/refactor-ia/boopcap/pull/42) <sub><code>refactor-ia/boopcap</code> · 31 dic 2026</sub>
-- [feat: preferencias de guardado y color de la barra](https://github.com/refactor-ia/boopcap/pull/32) <sub><code>refactor-ia/boopcap</code> · 31 dic 2026</sub>
+- [fix: avisos de la galería y grabación en curso](https://github.com/refactor-ia/boopcap/pull/43) <sub><code>refactor-ia/boopcap</code> · 31 dic 2026</sub>
+- [feat: flechas con curvas](https://github.com/refactor-ia/boopcap/pull/45) <sub><code>refactor-ia/boopcap</code> · 31 dic 2026</sub>
+- [feat: elegir el micrófono](https://github.com/refactor-ia/boopcap/pull/50) <sub><code>refactor-ia/boopcap</code> · 31 dic 2026</sub>
 <!-- prs:end -->
 
 ## RefactorIA.
